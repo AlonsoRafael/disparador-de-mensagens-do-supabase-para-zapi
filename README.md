@@ -1,0 +1,1 @@
+# disparador-de-mensagens-do-supabase-para-zapi
